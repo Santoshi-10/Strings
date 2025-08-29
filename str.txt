@@ -1,0 +1,3 @@
+str[start:end]
+string functions
+string functions that
